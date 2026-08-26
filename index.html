@@ -174,6 +174,62 @@
     .ex-header span:nth-child(4),.ex-row .ex-stat:nth-child(4){display:none;}
     .wc-grid{grid-template-columns:1fr 1fr;}
   }
+
+  /* 12-WEEK ROADMAP */
+  .roadmap-section{margin-top:48px;}
+  .roadmap-intro{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:20px 24px;margin-bottom:20px;box-shadow:var(--shadow);}
+  .roadmap-intro-title{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--text);margin-bottom:6px;}
+  .roadmap-intro-sub{font-size:12px;color:var(--muted);line-height:1.7;}
+  .phase-header{display:flex;align-items:center;gap:10px;margin:20px 0 12px;}
+  .phase-badge{font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:1px;padding:4px 12px;border-radius:4px;}
+  .phase-line{flex:1;height:1px;}
+  .ph-1 .phase-badge{background:var(--blueBg);color:var(--blue);}
+  .ph-1 .phase-line{background:var(--blue);opacity:0.2;}
+  .ph-2 .phase-badge{background:var(--orangeBg);color:var(--orange);}
+  .ph-2 .phase-line{background:var(--orange);opacity:0.2;}
+  .ph-3 .phase-badge{background:var(--greenBg);color:var(--green);}
+  .ph-3 .phase-line{background:var(--green);opacity:0.2;}
+  .week-card-rm{background:var(--white);border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:10px;box-shadow:var(--shadow);}
+  .week-card-rm.deload{border-left:4px solid #7a6500;}
+  .week-card-rm.checkpoint{border-left:4px solid var(--dance);}
+  .week-card-rm.normal{border-left:4px solid var(--border);}
+  .week-head-rm{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border2);}
+  .week-num-rm{font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--border);line-height:1;min-width:44px;}
+  .week-card-rm.deload .week-num-rm{color:#7a6500;}
+  .week-card-rm.checkpoint .week-num-rm{color:var(--dance);}
+  .week-title-rm{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:0.5px;color:var(--text);margin-bottom:3px;}
+  .week-tags-rm{display:flex;gap:5px;flex-wrap:wrap;}
+  .wtag{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:1px;padding:2px 7px;border-radius:8px;font-weight:600;}
+  .wt-gym{background:var(--accentLight);color:var(--accent);}
+  .wt-jump{background:var(--orangeBg);color:var(--orange);}
+  .wt-dance{background:var(--danceBg);color:var(--dance);}
+  .wt-deload{background:#fef9e7;color:#7a6500;}
+  .wt-body{background:var(--greenBg);color:var(--green);}
+  .wt-nutrition{background:var(--blueBg);color:var(--blue);}
+  .week-body-rm{padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .week-body-rm.single{grid-template-columns:1fr;}
+  .ib-label-rm{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:2px;color:var(--muted);margin-bottom:4px;text-transform:uppercase;}
+  .ib-content-rm{font-size:11px;color:var(--text2);line-height:1.6;}
+  .ib-content-rm strong{color:var(--text);font-weight:600;}
+  .highlight-box{border-radius:6px;padding:8px 10px;margin:0 12px 12px;font-size:11px;line-height:1.6;}
+  .hb-green{background:var(--greenBg);color:var(--green);}
+  .hb-orange{background:var(--orangeBg);color:var(--orange);}
+  .hb-blue{background:var(--blueBg);color:var(--blue);}
+  .hb-yellow{background:#fef9e7;color:#7a6500;}
+  .hb-dance{background:var(--danceBg);color:var(--dance);}
+  .highlight-box strong{font-weight:600;}
+  .roadmap-summary{background:var(--text);color:#f5f3ee;border-radius:10px;padding:20px;margin-top:20px;}
+  .rs-title{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:1px;margin-bottom:14px;}
+  .rs-title span{color:var(--accent);}
+  .rs-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .rs-item{background:#ffffff10;border-radius:6px;padding:10px 12px;}
+  .rs-label{font-family:'DM Mono',monospace;font-size:8px;color:#aaa;letter-spacing:2px;margin-bottom:4px;}
+  .rs-value{font-size:11px;color:#f5f3ee;line-height:1.5;}
+  .rs-value strong{color:var(--accent);font-weight:600;}
+  .roadmap-legend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:var(--white);border:1px solid var(--border);border-radius:8px;padding:12px 16px;margin-bottom:16px;}
+  .rl-title{font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:2px;}
+  .rl-item{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text2);}
+  .rl-dot{width:10px;height:10px;border-radius:2px;flex-shrink:0;}
 </style>
 </head>
 <body>
@@ -184,7 +240,7 @@
       <div class="modal-title" id="modalTitle"></div>
       <button class="modal-close" onclick="closeModal()">✕</button>
     </div>
-    <div class="modal-vid"><iframe id="modalFrame" src="" allowfullscreen allow="autoplay; encrypted-media"></iframe></div>
+    <div class="modal-vid"><iframe id="modalFrame" src="" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
     <div class="modal-tip" id="modalTip"></div>
   </div>
 </div>
@@ -625,6 +681,197 @@
   </div>
 </div>
 
+
+<div class="roadmap-section">
+  <div class="section-label" style="margin-top:0;">12-Week Roadmap</div>
+
+  <div class="roadmap-intro">
+    <div class="roadmap-intro-title">Your Week-by-Week Guide</div>
+    <div class="roadmap-intro-sub">Every week has a focus — training load, jump progression, pas de deux milestones, and what to expect from your body. Screenshot any week card to save it.</div>
+  </div>
+
+  <div class="roadmap-legend">
+    <span class="rl-title">KEY</span>
+    <span class="rl-item"><span class="rl-dot" style="background:#fdf0eb;border:1px solid var(--accent);"></span>Normal week</span>
+    <span class="rl-item"><span class="rl-dot" style="background:#fef9e7;border:1px solid #7a6500;"></span>Deload week</span>
+    <span class="rl-item"><span class="rl-dot" style="background:var(--danceBg);border:1px solid var(--dance);"></span>Checkpoint</span>
+  </div>
+
+  <!-- PHASE 1 -->
+  <div class="phase-header ph-1">
+    <span class="phase-badge">PHASE 1 — RE-ACCLIMATE</span>
+    <div class="phase-line"></div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">01</div>
+      <div><div class="week-title-rm">First Week Back — Start Light</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-nutrition">NUTRITION</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>2 sessions.</strong> Starting weights only. 3 sets per exercise. Rest as long as you need.</div></div>
+      <div><div class="ib-label-rm">Nutrition</div><div class="ib-content-rm"><strong>1,700 cal</strong> rest days. <strong>1,900 cal</strong> training days. Hit <strong>130g protein</strong> — only number that matters.</div></div>
+      <div><div class="ib-label-rm">Jump Training</div><div class="ib-content-rm">None yet. Focus on squat form and landing mechanics first.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm">Soreness. Scale may go up slightly from water retention. <strong>Normal — ignore the scale.</strong></div></div>
+    </div>
+    <div class="highlight-box hb-blue"><strong>📱 Action:</strong> Set up Cronometer tonight. Take Day 1 progress photos before your first session.</div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">02</div>
+      <div><div class="week-title-rm">Build the Habit</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-nutrition">NUTRITION</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>2–3 sessions.</strong> If a weight felt easy last week, add 2.5kg this week.</div></div>
+      <div><div class="ib-label-rm">Nutrition</div><div class="ib-content-rm">Regular meals saved in Cronometer by now. Logging takes under 2 min.</div></div>
+      <div><div class="ib-label-rm">Jump Training</div><div class="ib-content-rm"><strong>Introduce:</strong> Ankle bounces + squat-to-explode. 3×10. Focus on soft landing.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm">Soreness easing. Slight scale drop (0.3–0.7kg). Feeling stronger on basics.</div></div>
+    </div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">03</div>
+      <div><div class="week-title-rm">Find Your Working Weights</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-jump">JUMP</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>2–3 sessions.</strong> Know your starting weights for every exercise by end of week. Log them all.</div></div>
+      <div><div class="ib-label-rm">Overhead</div><div class="ib-content-rm">Plate hold: <strong>5kg for 30s × 3.</strong> Note the time — this is your pas de deux baseline.</div></div>
+      <div><div class="ib-label-rm">Jump Training</div><div class="ib-content-rm"><strong>Add box jumps.</strong> 3×5. Max height every rep. Land soft and controlled.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm">0.5–1kg total loss. Clothes starting to feel slightly looser.</div></div>
+    </div>
+  </div>
+
+  <div class="week-card-rm deload">
+    <div class="week-head-rm"><div class="week-num-rm">04</div>
+      <div><div class="week-title-rm">Deload — Active Recovery</div>
+        <div class="week-tags-rm"><span class="wtag wt-deload">DELOAD</span></div></div></div>
+    <div class="week-body-rm single">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>Drop all weights by 40%.</strong> Same exercises, same sets and reps, just lighter. Joints and nervous system need this after 3 hard weeks back.</div></div>
+    </div>
+    <div class="highlight-box hb-yellow"><strong>✈️ Tip:</strong> Heavy flying week? Use it as your deload. Come back fresh at full load next week.</div>
+  </div>
+
+  <!-- PHASE 2 -->
+  <div class="phase-header ph-2">
+    <span class="phase-badge">PHASE 2 — BUILD MOMENTUM</span>
+    <div class="phase-line"></div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">05</div>
+      <div><div class="week-title-rm">Progressive Overload Begins</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-jump">JUMP</span><span class="wtag wt-dance">PAS DE DEUX</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>3 sessions.</strong> 4 sets on overhead press and deadlift. Apply the 2-in-a-row rule.</div></div>
+      <div><div class="ib-label-rm">Overhead</div><div class="ib-content-rm">Plate hold: <strong>7.5kg for 30s.</strong> Single arm press — match both sides with no wobble.</div></div>
+      <div><div class="ib-label-rm">Jump Training</div><div class="ib-content-rm"><strong>Box jumps 4×6.</strong> Add jump squats 3×8 after box jumps.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm"><strong>1.5–2.5kg total loss.</strong> Energy improving. Weights moving up weekly.</div></div>
+    </div>
+  </div>
+
+  <div class="week-card-rm checkpoint">
+    <div class="week-head-rm"><div class="week-num-rm">06</div>
+      <div><div class="week-title-rm">First Visible Changes</div>
+        <div class="week-tags-rm"><span class="wtag wt-body">BODY CHANGE</span><span class="wtag wt-gym">GYM</span><span class="wtag wt-jump">JUMP</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>3 sessions.</strong> Introduce push press if not already — primary lift simulation movement.</div></div>
+      <div><div class="ib-label-rm">Body</div><div class="ib-content-rm">Waistline noticeably slimmer. Top of abs may start showing. <strong>2–3.5kg total loss.</strong></div></div>
+      <div><div class="ib-label-rm">Jump Training</div><div class="ib-content-rm"><strong>Measure vertical jump</strong> — mark wall with chalk. This is your baseline to beat.</div></div>
+      <div><div class="ib-label-rm">Nutrition</div><div class="ib-content-rm">Still hitting 130g protein daily? If not, add a protein shake or extra chicken.</div></div>
+    </div>
+    <div class="highlight-box hb-dance"><strong>📸 Take progress photos this week</strong> — same angles as Day 1. The difference will surprise you.</div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">07</div>
+      <div><div class="week-title-rm">Strength Building</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-jump">JUMP</span><span class="wtag wt-dance">PAS DE DEUX</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>3 sessions.</strong> Weights noticeably heavier than week 1. Overhead press feeling natural.</div></div>
+      <div><div class="ib-label-rm">Overhead</div><div class="ib-content-rm">Plate hold: target <strong>10kg for 40s.</strong> Farmer's carry — go heavier this week.</div></div>
+      <div><div class="ib-label-rm">Jump Training</div><div class="ib-content-rm"><strong>Introduce depth jumps.</strong> Step off box, land, jump immediately. 3×5. Minimal ground contact.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm"><strong>3–4.5kg total loss.</strong> Jeans fitting better. Upper abs visible when standing.</div></div>
+    </div>
+  </div>
+
+  <div class="week-card-rm deload">
+    <div class="week-head-rm"><div class="week-num-rm">08</div>
+      <div><div class="week-title-rm">Deload — Let It Settle</div>
+        <div class="week-tags-rm"><span class="wtag wt-deload">DELOAD</span></div></div></div>
+    <div class="week-body-rm single">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>Drop weights 40%.</strong> Your body consolidates strength gains during deload — this is when adaptation actually happens.</div></div>
+    </div>
+    <div class="highlight-box hb-yellow"><strong>⬆️ Jump note:</strong> Full rest from jump training this week. Tendons need this recovery window to adapt.</div>
+  </div>
+
+  <!-- PHASE 3 -->
+  <div class="phase-header ph-3">
+    <span class="phase-badge">PHASE 3 — DIAL IN</span>
+    <div class="phase-line"></div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">09</div>
+      <div><div class="week-title-rm">Peak Training Begins</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-jump">JUMP</span><span class="wtag wt-dance">PAS DE DEUX</span><span class="wtag wt-body">BODY CHANGE</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>3–4 sessions.</strong> Come back feeling fresher and stronger than before deload. Trust the process.</div></div>
+      <div><div class="ib-label-rm">Overhead</div><div class="ib-content-rm">Target <strong>10–12kg plate hold for 45s.</strong> Push press — add 2.5kg from last working weight.</div></div>
+      <div><div class="ib-label-rm">Jump Training</div><div class="ib-content-rm"><strong>Single leg box jumps.</strong> 3×5 each leg. Hardest variation — take time with landing.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm"><strong>4–6kg total loss.</strong> Clear muscle definition returning. People start noticing.</div></div>
+    </div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">10</div>
+      <div><div class="week-title-rm">Tighten Everything</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-nutrition">NUTRITION</span><span class="wtag wt-body">BODY CHANGE</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>3–4 sessions.</strong> Every main lift at a challenging weight. Still feels easy? Add weight — fix it this week.</div></div>
+      <div><div class="ib-label-rm">Nutrition</div><div class="ib-content-rm">Tighten calorie tracking. Be honest in Cronometer. Last 3 weeks is where discipline pays off most.</div></div>
+      <div><div class="ib-label-rm">Jump</div><div class="ib-content-rm">Measure vertical vs week 6 baseline. Should be higher. Max effort 5×3.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm"><strong>5–7kg total loss.</strong> Abs visible in good lighting. Shoulders broader and defined.</div></div>
+    </div>
+  </div>
+
+  <div class="week-card-rm normal">
+    <div class="week-head-rm"><div class="week-num-rm">11</div>
+      <div><div class="week-title-rm">Final Push</div>
+        <div class="week-tags-rm"><span class="wtag wt-gym">GYM</span><span class="wtag wt-dance">PAS DE DEUX</span><span class="wtag wt-jump">JUMP</span></div></div></div>
+    <div class="week-body-rm">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>3–4 sessions.</strong> Go for personal bests on overhead press and hip thrust. You've earned it.</div></div>
+      <div><div class="ib-label-rm">Overhead</div><div class="ib-content-rm">Plate hold target: <strong>15kg for 45s.</strong> Hit this = real overhead lift endurance.</div></div>
+      <div><div class="ib-label-rm">Jump</div><div class="ib-content-rm">Depth drop into max vertical 4×4. Sprint into jump 3×3. Real air by now.</div></div>
+      <div><div class="ib-label-rm">Expect</div><div class="ib-content-rm"><strong>5.5–7.5kg total loss.</strong> Looking close to goal photos. Clothes very different.</div></div>
+    </div>
+  </div>
+
+  <div class="week-card-rm checkpoint">
+    <div class="week-head-rm"><div class="week-num-rm">12</div>
+      <div><div class="week-title-rm">Week 12 — Assessment & Reset</div>
+        <div class="week-tags-rm"><span class="wtag wt-body">CHECKPOINT</span><span class="wtag wt-deload">DELOAD</span><span class="wtag wt-dance">PAS DE DEUX</span></div></div></div>
+    <div class="week-body-rm single">
+      <div><div class="ib-label-rm">Training</div><div class="ib-content-rm"><strong>Deload this week.</strong> 40% reduction. Let your body consolidate 12 weeks of work.</div></div>
+    </div>
+    <div class="highlight-box hb-dance"><strong>📸 Take Week 12 progress photos.</strong> Same angles as Day 1. Compare side by side — this is your proof of work.</div>
+    <div class="highlight-box hb-green"><strong>🩰 Pas de deux test:</strong> Plate hold 15kg for 45s. Push press at 85% max. Measure vertical jump. Compare to week 1.</div>
+    <div class="highlight-box hb-orange"><strong>⬆️ Jump test:</strong> Compare vertical to week 6 mark. Should be 3–6cm higher.</div>
+    <div class="highlight-box hb-blue" style="margin-bottom:12px;"><strong>📋 Then plan the next 8 weeks</strong> to finish the job and get back to exactly where you were.</div>
+  </div>
+
+  <div class="roadmap-summary">
+    <div class="rs-title">12 WEEK <span>SUMMARY</span></div>
+    <div class="rs-grid">
+      <div class="rs-item"><div class="rs-label">EXPECTED FAT LOSS</div><div class="rs-value"><strong>5–8kg</strong> total body fat</div></div>
+      <div class="rs-item"><div class="rs-label">DELOAD WEEKS</div><div class="rs-value">Weeks <strong>4, 8 & 12</strong></div></div>
+      <div class="rs-item"><div class="rs-label">JUMP PROGRESSION</div><div class="rs-value">Bounces → Box → Depth → Single leg → Max effort</div></div>
+      <div class="rs-item"><div class="rs-label">OVERHEAD HOLD</div><div class="rs-value"><strong>5kg → 15kg</strong> for 45s by week 12</div></div>
+      <div class="rs-item"><div class="rs-label">VISIBLE CHANGES</div><div class="rs-value">Start week <strong>6.</strong> Clear by week <strong>9.</strong> Goal by week <strong>12.</strong></div></div>
+      <div class="rs-item"><div class="rs-label">PHOTO CHECKPOINTS</div><div class="rs-value">Day 1 · Week 6 · Week 12</div></div>
+    </div>
+  </div>
+
+</div>
+
 </main>
 <footer>✈ CABIN CREW · 🩰 PAS DE DEUX · BUILT FOR BOTH</footer>
 
@@ -638,7 +885,7 @@
   }
   function openVideo(name,videoId,tip){
     document.getElementById('modalTitle').textContent=name;
-    document.getElementById('modalFrame').src='https://www.youtube.com/embed/'+videoId+'?autoplay=1&rel=0&modestbranding=1';
+    document.getElementById('modalFrame').src='https://www.youtube.com/embed/'+videoId+'?autoplay=1&mute=1&rel=0&modestbranding=1&playsinline=1';
     document.getElementById('modalTip').innerHTML=tip;
     document.getElementById('modal').classList.add('open');
     document.body.style.overflow='hidden';
